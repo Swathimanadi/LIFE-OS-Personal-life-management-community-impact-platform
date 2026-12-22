@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | LifeOS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+
+<body class="auth-body">
+
+<header class="auth-navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">L</span>
+        LIFE<span>OS</span>
+    </a>
+
+    <div class="auth-nav-actions">
+        <a href="index.html">← Back to Home</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☾</button>
+    </div>
+</header>
+
+<main class="auth-container">
+
+    <section class="auth-visual">
+        <div class="auth-visual-content">
+            <span class="section-tag">WELCOME TO LIFEOS</span>
+
+            <h1>Your life.<br>
+                Your goals.<br>
+                <span>Your journey.</span>
+            </h1>
+
+            <p>
+                Everything you need to organize your day,
+                grow personally and make a positive difference.
+            </p>
+
+            <div class="auth-highlight">
+                <span>✦</span>
+                <div>
+                    <strong>One platform. Six possibilities.</strong>
+                    <small>Manage your life. Improve your world.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="login-section">
+
+        <div class="login-card">
+
+            <div class="login-heading">
+                <div class="login-symbol">L</div>
+                <h2>Welcome Back!</h2>
+                <p>Enter your details to access your LifeOS account.</p>
+            </div>
+
+            <form id="loginForm" novalidate>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+                    <small class="error-message" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button type="button" id="togglePassword">
+                            Show
+                        </button>
+                    </div>
+
+                    <small class="error-message" id="passwordError"></small>
+                </div>
+
+                <div class="login-options">
+                    <label class="remember-label">
+                        <input type="checkbox" id="rememberMe">
+                        Remember me
+                    </label>
+                    <a href="#" id="forgotPassword">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="login-submit" id="loginButton">
+                    Login to LifeOS →
+                </button>
+
+                <div id="loginMessage" class="login-message" role="status" aria-live="polite"></div>
+
+            </form>
+
+            <div class="auth-divider">
+                <span>NEW TO LIFEOS?</span>
+            </div>
+
+            <p class="register-text">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </p>
+
+            <p class="auth-footer">
+                By continuing, you agree to use LifeOS responsibly.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/api-client.js"></script>
+<script src="js/login.js"></script>
+
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

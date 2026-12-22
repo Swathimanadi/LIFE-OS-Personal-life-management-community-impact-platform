@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LifeOS | Manage Your Life</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="assets/vendor/lucide.min.js"></script>
+
+    <style>
+        .login-nav-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 11px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .login-nav-button:hover {
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 650px) {
+            .login-nav-button {
+                padding: 9px 15px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND EFFECT -->
+<div class="background-glow"></div>
+<div class="background-glow glow-two"></div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="#" class="logo">
+        <span class="logo-icon">L</span>
+        LifeOS<span class="dot">.</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+            <i data-lucide="moon"></i>
+        </button>
+
+        <a href="login.html" class="nav-button login-nav-button">
+            Login ↗
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            <i data-lucide="menu"></i>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero section" id="home">
+
+    <div class="hero-content reveal">
+
+        <div class="announcement">
+            <span class="pulse"></span>
+            YOUR LIFE. YOUR GOALS. YOUR IMPACT.
+        </div>
+
+        <h1>
+            Manage Your Life.
+            <span class="gradient-text">Improve Your World.</span>
+        </h1>
+
+        <p class="hero-description">
+            One intelligent platform to organize your daily life,
+            achieve academic goals, connect with communities,
+            and create a positive impact on the world.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="login.html" class="primary-btn">
+                Login to LifeOS
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Discover More
+            </a>
+
+        </div>
+
+        <div class="hero-trust">
+            <span><i data-lucide="check-circle"></i> Smart Management</span>
+            <span><i data-lucide="check-circle"></i> Community Impact</span>
+        </div>
+
+    </div>
+
+
+    <!-- DASHBOARD PREVIEW -->
+    <div class="hero-visual reveal">
+
+        <div class="dashboard-card">
+
+            <div class="dashboard-top">
+                <div>
+                    <span class="small-text">YOUR PERSONAL SPACE</span>
+                    <h3>Life Dashboard</h3>
+                </div>
+
+                <div class="online-status">
+                    <span class="pulse"></span> Active
+                </div>
+            </div>
+
+            <div class="welcome-box">
+                <span>Welcome to your journey 👋</span>
+                <h2>Make today count.</h2>
+                <p>Small steps. Big changes.</p>
+            </div>
+
+            <div class="dashboard-stats">
+
+                <div class="stat-box">
+                    <i data-lucide="book-open"></i>
+                    <span>Study Goals</span>
+                    <h3 class="counter" data-target="85">0</h3>
+                    <small>% completed</small>
+                </div>
+
+                <div class="stat-box">
+                    <i data-lucide="leaf"></i>
+                    <span>Green Score</span>
+                    <h3 class="counter" data-target="72">0</h3>
+                    <small>% progress</small>
+                </div>
+
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-heading">
+                    <span>Weekly Progress</span>
+                    <strong>78%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="dashboard-bottom">
+                <span><i data-lucide="sparkles"></i> Keep growing!</span>
+                <span>LifeOS v1.0</span>
+            </div>
+
+        </div>
+
+        <div class="floating-card floating-one">
+            <i data-lucide="trophy"></i>
+            <div>
+                <strong>Goal achieved!</strong>
+                <small>Keep moving forward</small>
+            </div>
+        </div>
+
+        <div class="floating-card floating-two">
+            <i data-lucide="heart-handshake"></i>
+            <div>
+                <strong>Make an impact</strong>
+                <small>Change starts with you</small>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="features-section section" id="features">
+
+    <div class="section-heading reveal">
+        <span class="section-label">WHAT YOU CAN DO</span>
+
+        <h2>
+            Everything you need.
+            <span class="gradient-text">All in one place.</span>
+        </h2>
+
+        <p>
+            Six powerful modules designed to make your personal,
+            academic and social life better.
+        </p>
+    </div>
+
+
+    <div class="features-grid">
+
+        <article class="feature-card reveal">
+            <div class="feature-icon green">
+                <i data-lucide="calendar-check"></i>
+            </div>
+
+            <span class="card-number">01 / PERSONAL</span>
+
+            <h3>Personal Life Manager</h3>
+
+            <p>
+                Organize your daily activities, manage tasks,
+                set goals and build productive habits.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="Personal Life Manager">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="feature-card reveal">
+            <div class="feature-icon blue">
+                <i data-lucide="graduation-cap"></i>
+            </div>
+
+            <span class="card-number">02 / EDUCATION</span>
+
+            <h3>Study Planner</h3>
+
+            <p>
+                Plan your study schedule, track learning progress
+                and manage academic goals.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="Study Planner">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="feature-card reveal">
+            <div class="feature-icon orange">
+                <i data-lucide="map-pin"></i>
+            </div>
+
+            <span class="card-number">03 / COMMUNITY</span>
+
+            <h3>Issue Reporter</h3>
+
+            <p>
+                Report local community problems and help
+                bring important issues into attention.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="Community Issue Reporter">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="feature-card reveal">
+            <div class="feature-icon purple">
+                <i data-lucide="hand-heart"></i>
+            </div>
+
+            <span class="card-number">04 / VOLUNTEERING</span>
+
+            <h3>Volunteer Connect</h3>
+
+            <p>
+                Discover volunteering opportunities and connect
+                with people who want to make a difference.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="Volunteer Connect">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="feature-card reveal">
+            <div class="feature-icon green">
+                <i data-lucide="sprout"></i>
+            </div>
+
+            <span class="card-number">05 / ENVIRONMENT</span>
+
+            <h3>GreenLife Tracker</h3>
+
+            <p>
+                Track eco-friendly habits, monitor sustainability
+                activities and promote a greener lifestyle.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="GreenLife Tracker">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+
+        <article class="feature-card reveal">
+            <div class="feature-icon pink">
+                <i data-lucide="chart-no-axes-combined"></i>
+            </div>
+
+            <span class="card-number">06 / ANALYTICS</span>
+
+            <h3>Impact Analytics</h3>
+
+            <p>
+                Understand your progress through meaningful
+                statistics, reports and visual insights.
+            </p>
+
+            <a href="login.html" class="feature-link" data-feature="Impact Analytics">
+                Explore module <i data-lucide="arrow-up-right"></i>
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about-section section" id="about">
+
+    <div class="about-content reveal">
+
+        <span class="section-label">WHY LIFEOS?</span>
+
+        <h2>
+            Your everyday actions can create
+            <span class="gradient-text">extraordinary change.</span>
+        </h2>
+
+        <p>
+            LifeOS brings personal productivity and social
+            responsibility together. It helps individuals
+            organize their goals while encouraging positive
+            changes in their communities.
+        </p>
+
+        <div class="about-points">
+            <div><i data-lucide="check-circle"></i> Manage everyday activities</div>
+            <div><i data-lucide="check-circle"></i> Improve academic productivity</div>
+            <div><i data-lucide="check-circle"></i> Participate in community development</div>
+            <div><i data-lucide="check-circle"></i> Build sustainable habits</div>
+        </div>
+
+    </div>
+
+    <div class="about-visual reveal">
+        <div class="about-circle">
+            <div class="circle-inner">
+                <i data-lucide="globe"></i>
+                <h3>One Platform</h3>
+                <p>Multiple Possibilities</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- IMPACT SECTION -->
+<section class="impact-section section" id="impact">
+
+    <div class="section-heading reveal">
+        <span class="section-label">OUR VISION</span>
+
+        <h2>
+            Small actions.
+            <span class="gradient-text">Meaningful impact.</span>
+        </h2>
+
+        <p>
+            A smarter approach to personal growth and community development.
+        </p>
+    </div>
+
+    <div class="impact-grid reveal">
+
+        <div class="impact-card">
+            <i data-lucide="target"></i>
+            <h3>Personal Growth</h3>
+            <p>Turn your goals into consistent daily actions.</p>
+        </div>
+
+        <div class="impact-card">
+            <i data-lucide="users"></i>
+            <h3>Community Power</h3>
+            <p>Connect people and encourage collective action.</p>
+        </div>
+
+        <div class="impact-card">
+            <i data-lucide="earth"></i>
+            <h3>Better Planet</h3>
+            <p>Promote sustainable habits for a better future.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ SECTION -->
+<section class="faq-section section" id="faq">
+
+    <div class="section-heading reveal">
+        <span class="section-label">HAVE QUESTIONS?</span>
+        <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-container reveal">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What is LifeOS?
+                <i data-lucide="plus"></i>
+            </button>
+
+            <div class="faq-answer">
+                LifeOS is a platform designed to manage personal
+                activities, academic goals and community impact.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Who can use LifeOS?
+                <i data-lucide="plus"></i>
+            </button>
+
+            <div class="faq-answer">
+                Students and individuals interested in productivity,
+                volunteering and sustainability can use LifeOS.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What are the main features?
+                <i data-lucide="plus"></i>
+            </button>
+
+            <div class="faq-answer">
+                LifeOS includes a personal life manager, study planner,
+                issue reporter, volunteer connect, GreenLife tracker
+                and impact analytics.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA SECTION -->
+<section class="cta-section section reveal">
+
+    <div class="cta-box">
+        <span class="section-label">START YOUR JOURNEY</span>
+
+        <h2>
+            Your next chapter
+            <span class="gradient-text">starts here.</span>
+        </h2>
+
+        <p>
+            Take control of your goals. Connect with your community.
+            Make every action count.
+        </p>
+
+        <a href="login.html" class="primary-btn">
+            Login to Get Started
+            <i data-lucide="arrow-up-right"></i>
+        </a>
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div>
+            <a href="#" class="logo">
+                <span class="logo-icon">L</span>
+                LifeOS<span class="dot">.</span>
+            </a>
+
+            <p>Manage Your Life. Improve Your World.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 LifeOS. All rights reserved.</span>
+        <span>Built for a better tomorrow ✨</span>
+    </div>
+
+</footer>
+
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+    <i data-lucide="check-circle"></i>
+    <span id="toastMessage">Welcome to LifeOS!</span>
+</div>
+
+
+<button class="back-top" id="backTop" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+</button>
+
+
+<script src="js/script.js"></script>
+
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

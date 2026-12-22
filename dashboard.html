@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeOS | Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="assets/vendor/lucide.min.js"></script>
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+        <a href="index.html" class="logo">Life<span>OS.</span></a>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="#overview" class="nav-link active">
+                <i data-lucide="layout-dashboard"></i> Overview
+            </a>
+            <a href="#modules" class="nav-link">
+                <i data-lucide="grid-2x2"></i> My Modules
+            </a>
+            <a href="#quick-actions" class="nav-link">
+                <i data-lucide="zap"></i> Quick Actions
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button id="themeBtn" class="sidebar-btn">
+                <i data-lucide="moon"></i> Toggle Theme
+            </button>
+            <button id="logoutBtn" class="sidebar-btn logout">
+                <i data-lucide="log-out"></i> Logout
+            </button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <button class="menu-toggle" id="menuBtn">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Your personal life management space</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar" id="avatar">U</div>
+                <div>
+                    <h4 id="userName">User</h4>
+                    <small>LifeOS Member</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome" id="overview">
+            <div>
+                <p class="welcome-label">YOUR PERSONAL SPACE</p>
+                <h1>Welcome back, <span id="welcomeName">User</span> 👋</h1>
+                <p>Make today productive. Small steps create big changes.</p>
+            </div>
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple"><i data-lucide="target"></i></div>
+                <p>Total Goals</p>
+                <h2 id="goalCount">0</h2>
+                <small>Goals added</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green"><i data-lucide="check-circle"></i></div>
+                <p>Completed Tasks</p>
+                <h2 id="taskCount">0</h2>
+                <small>Tasks completed</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange"><i data-lucide="flame"></i></div>
+                <p>Habits</p>
+                <h2 id="habitCount">0</h2>
+                <small>Habits tracked</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue"><i data-lucide="leaf"></i></div>
+                <p>Impact Points</p>
+                <h2 id="impactCount">0</h2>
+                <small>Points earned</small>
+            </div>
+
+        </section>
+
+        <section class="section" id="modules">
+            <div class="section-heading">
+                <div>
+                    <h2>Explore Your Modules</h2>
+                    <p>Everything you need in one place.</p>
+                </div>
+            </div>
+
+            <div class="modules-grid">
+
+                <a href="personal-life.html" class="module-card">
+                    <div class="module-icon purple"><i data-lucide="target"></i></div>
+                    <h3>Personal Life Manager</h3>
+                    <p>Manage your daily tasks, goals and habits.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+                <a href="study-planner.html" class="module-card">
+                    <div class="module-icon blue"><i data-lucide="book-open"></i></div>
+                    <h3>Smart Study Planner</h3>
+                    <p>Organize your study sessions and learning.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+                <a href="community.html" class="module-card">
+                    <div class="module-icon orange"><i data-lucide="map-pin"></i></div>
+                    <h3>Community Issue Reporter</h3>
+                    <p>Report problems in your community.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+                <a href="volunteer.html" class="module-card">
+                    <div class="module-icon green"><i data-lucide="hand-heart"></i></div>
+                    <h3>Volunteer Connect</h3>
+                    <p>Discover opportunities to help others.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+                <a href="greenlife.html" class="module-card">
+                    <div class="module-icon green"><i data-lucide="sprout"></i></div>
+                    <h3>GreenLife Tracker</h3>
+                    <p>Track your eco-friendly activities.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+                <a href="analytics.html" class="module-card">
+                    <div class="module-icon pink"><i data-lucide="chart-no-axes-combined"></i></div>
+                    <h3>Impact Analytics</h3>
+                    <p>Understand your progress and achievements.</p>
+                    <span>Explore Module →</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="section quick-section" id="quick-actions">
+            <h2>Quick Actions</h2>
+            <p>Start something productive today.</p>
+
+            <div class="quick-grid">
+                <button onclick="quickAction('task')">
+                    <i data-lucide="plus-circle"></i>
+                    Add New Task
+                </button>
+
+                <button onclick="quickAction('goal')">
+                    <i data-lucide="target"></i>
+                    Create New Goal
+                </button>
+
+                <button onclick="quickAction('habit')">
+                    <i data-lucide="activity"></i>
+                    Track a Habit
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 LifeOS. Manage Your Life. Improve Your World.
+        </footer>
+
+    </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/api-client.js"></script>
+<script src="js/dashboard.js"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

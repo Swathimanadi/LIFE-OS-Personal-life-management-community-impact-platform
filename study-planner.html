@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeOS | Smart Study Planner</title>
+<link rel="stylesheet" href="css/study-planner.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="assets/vendor/lucide.min.js"></script>
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="logo">Life<span>OS.</span></a>
+    <div>
+        <button id="themeBtn">☾</button>
+        <a href="dashboard.html" class="back-btn">← Dashboard</a>
+    </div>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <span>SMART STUDY PLANNER</span>
+    <h1>Study smarter. Achieve more. 📚</h1>
+    <p>Plan your learning, manage deadlines and stay ahead.</p>
+</section>
+
+<section class="stats">
+    <div class="card">
+        <p>Total Subjects</p>
+        <h2 id="subjectCount">0</h2>
+    </div>
+    <div class="card">
+        <p>Study Sessions</p>
+        <h2 id="sessionCount">0</h2>
+    </div>
+    <div class="card">
+        <p>Completed Sessions</p>
+        <h2 id="completedCount">0</h2>
+    </div>
+    <div class="card">
+        <p>Assignments</p>
+        <h2 id="assignmentCount">0</h2>
+    </div>
+</section>
+
+<section class="panel">
+    <h2>📖 My Subjects</h2>
+    <form id="subjectForm" class="form">
+        <input id="subjectName" placeholder="Subject name" required>
+        <input id="subjectColor" type="color" value="#7665ff">
+        <button>Add Subject</button>
+    </form>
+    <div id="subjectList" class="subject-grid"></div>
+</section>
+
+<section class="panel">
+    <h2>📅 Study Schedule</h2>
+    <form id="sessionForm" class="form">
+        <input id="sessionTopic" placeholder="Topic to study" required>
+        <select id="sessionSubject" required>
+            <option value="">Select subject</option>
+        </select>
+        <input id="sessionDate" type="date" required>
+        <input id="sessionTime" type="time" required>
+        <input id="sessionDuration" type="number" min="1" max="600" placeholder="Minutes" required>
+        <button>Add Session</button>
+    </form>
+    <div id="sessionList"></div>
+</section>
+
+<section class="panel">
+    <h2>📝 Assignment & Exam Deadlines</h2>
+    <form id="assignmentForm" class="form">
+        <input id="assignmentName" placeholder="Assignment / Exam name" required>
+        <select id="assignmentSubject" required>
+            <option value="">Select subject</option>
+        </select>
+        <input id="assignmentDate" type="date" required>
+        <select id="assignmentType">
+            <option value="Assignment">Assignment</option>
+            <option value="Exam">Exam</option>
+        </select>
+        <button>Add Deadline</button>
+    </form>
+    <div id="assignmentList"></div>
+</section>
+
+<section class="panel">
+    <h2>📈 Study Progress</h2>
+    <div class="progress">
+        <div id="progressFill"></div>
+    </div>
+    <strong id="progressText">0% completed</strong>
+</section>
+
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/api-client.js"></script>
+<script src="js/study-planner.js"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

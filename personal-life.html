@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeOS | Personal Life Manager</title>
+<link rel="stylesheet" href="css/personal-life.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="assets/vendor/lucide.min.js"></script>
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="dashboard.html" class="logo">Life<span>OS.</span></a>
+    <div class="top-actions">
+        <button id="themeBtn"><i data-lucide="moon"></i></button>
+        <a href="dashboard.html" class="back-btn">← Dashboard</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <span>PERSONAL LIFE MANAGER</span>
+            <h1>Take control of your day. ✨</h1>
+            <p>Organize your tasks, achieve your goals and build better habits.</p>
+        </div>
+        <div class="welcome-icon">🎯</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <i data-lucide="list-checks"></i>
+            <p>Total Tasks</p>
+            <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="stat-card">
+            <i data-lucide="check-circle"></i>
+            <p>Completed</p>
+            <h2 id="completedTasks">0</h2>
+        </div>
+        <div class="stat-card">
+            <i data-lucide="target"></i>
+            <p>Goals</p>
+            <h2 id="totalGoals">0</h2>
+        </div>
+        <div class="stat-card">
+            <i data-lucide="flame"></i>
+            <p>Habits</p>
+            <h2 id="totalHabits">0</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <div class="section-title">
+            <div>
+                <h2>My Tasks</h2>
+                <p>Stay organized and get things done.</p>
+            </div>
+        </div>
+
+        <form id="taskForm" class="task-form">
+            <input type="hidden" id="taskId">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" required>
+            <select id="taskPriority">
+                <option value="Low">Low Priority</option>
+                <option value="Medium" selected>Medium Priority</option>
+                <option value="High">High Priority</option>
+            </select>
+            <input type="date" id="taskDate">
+            <button type="submit" id="taskSubmit">+ Add Task</button>
+        </form>
+
+        <div class="task-tools">
+            <input type="search" id="taskSearch" placeholder="Search tasks...">
+            <select id="taskFilter">
+                <option value="All">All Tasks</option>
+                <option value="Pending">Pending</option>
+                <option value="Completed">Completed</option>
+            </select>
+        </div>
+
+        <div id="taskList" class="task-list"></div>
+    </section>
+
+    <section class="two-columns">
+
+        <div class="panel">
+            <h2>My Goals 🎯</h2>
+            <p class="muted">Turn your dreams into milestones.</p>
+
+            <form id="goalForm" class="simple-form">
+                <input type="text" id="goalInput" placeholder="Enter your goal..." required>
+                <button type="submit">Add Goal</button>
+            </form>
+
+            <div id="goalList" class="goal-list"></div>
+        </div>
+
+        <div class="panel">
+            <h2>Daily Habits 🔥</h2>
+            <p class="muted">Build consistency every day.</p>
+
+            <form id="habitForm" class="simple-form">
+                <input type="text" id="habitInput" placeholder="Enter a habit..." required>
+                <button type="submit">Add Habit</button>
+            </form>
+
+            <div id="habitList" class="habit-list"></div>
+        </div>
+
+    </section>
+
+    <section class="panel progress-panel">
+        <h2>Your Productivity</h2>
+        <p class="muted">Track your task completion progress.</p>
+        <div class="progress-track">
+            <div id="progressFill"></div>
+        </div>
+        <strong id="progressText">0% completed</strong>
+    </section>
+
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script src="js/api-client.js"></script>
+<script src="js/personal-life.js"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

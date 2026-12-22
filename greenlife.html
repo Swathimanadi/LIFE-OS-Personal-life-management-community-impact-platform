@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLife Tracker | LifeOS</title>
+
+    <link rel="stylesheet" href="css/greenlife.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <div>
+            <a href="dashboard.html" class="back-link">← Dashboard</a>
+            <h1>GreenLife <span>Tracker</span></h1>
+            <p>Small actions today. A greener tomorrow.</p>
+        </div>
+
+        <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+    </header>
+
+    <section class="hero">
+        <div>
+            <span class="hero-label">YOUR SUSTAINABILITY JOURNEY</span>
+            <h2>Live Green. Think Clean. 🌎</h2>
+            <p>Track your eco-friendly habits and make every action count.</p>
+        </div>
+        <div class="hero-icon">🌿</div>
+    </section>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <span>🌱</span>
+            <h2 id="totalActions">0</h2>
+            <p>Green Actions</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🌍</span>
+            <h2 id="totalImpact">0</h2>
+            <p>Estimated CO₂ Saved (kg)</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🔥</span>
+            <h2 id="activeDays">0</h2>
+            <p>Active Days</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🏆</span>
+            <h2 id="greenPoints">0</h2>
+            <p>Green Points</p>
+        </div>
+    </section>
+
+    <main class="main-grid">
+
+        <section class="panel activity-panel">
+            <div class="section-heading">
+                <h2>➕ Log a Green Activity</h2>
+                <p>Record an eco-friendly action you completed.</p>
+            </div>
+
+            <form id="greenForm">
+
+                <label for="activityType">Activity</label>
+                <select id="activityType" required>
+                    <option value="">Choose an activity</option>
+                    <option value="Cycling">🚲 Cycling instead of driving</option>
+                    <option value="Public Transport">🚌 Using public transport</option>
+                    <option value="Reusable Bag">🛍️ Using reusable bags</option>
+                    <option value="No Plastic">♻️ Avoiding single-use plastic</option>
+                    <option value="Saving Electricity">💡 Saving electricity</option>
+                    <option value="Planting Trees">🌳 Planting or caring for trees</option>
+                    <option value="Water Saving">💧 Saving water</option>
+                    <option value="Waste Segregation">🗑️ Separating waste</option>
+                </select>
+
+                <label for="activityDate">Date</label>
+                <input type="date" id="activityDate" required>
+
+                <label for="activityNote">Description (Optional)</label>
+                <textarea id="activityNote" rows="3"
+                    maxlength="200"
+                    placeholder="Describe your green activity..."></textarea>
+
+                <button type="submit" class="primary-btn">
+                    + Add Green Activity
+                </button>
+
+                <p class="note">
+                    CO₂ values are illustrative estimates, not measured results.
+                </p>
+            </form>
+        </section>
+
+        <section class="panel progress-panel">
+            <div class="section-heading">
+                <h2>🌳 Your Green Progress</h2>
+                <p>Track your journey towards a greener lifestyle.</p>
+            </div>
+
+            <div class="progress-content">
+                <div class="progress-circle" id="progressCircle">
+                    <div>
+                        <h2 id="progressPercent">0%</h2>
+                        <p>Weekly Goal</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="goal-info">
+                <div>
+                    <span>Weekly green actions</span>
+                    <strong id="weeklyCount">0 / 7</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <p id="goalMessage">
+                    Complete 7 green actions this week!
+                </p>
+            </div>
+
+            <div class="tip-card">
+                <span>💡 Daily Green Tip</span>
+                <p id="dailyTip">
+                    Carry a reusable water bottle instead of buying plastic bottles.
+                </p>
+                <button id="nextTip" type="button">Next Tip →</button>
+            </div>
+        </section>
+
+    </main>
+
+    <section class="panel history-panel">
+        <div class="section-heading">
+            <h2>📋 Activity History</h2>
+            <p>Your recently recorded eco-friendly actions.</p>
+        </div>
+
+        <div class="history-filter">
+            <input type="search" id="searchActivity"
+                placeholder="Search activities...">
+
+            <select id="historyFilter">
+                <option value="All">All Activities</option>
+                <option value="Cycling">Cycling</option>
+                <option value="Public Transport">Public Transport</option>
+                <option value="Reusable Bag">Reusable Bag</option>
+                <option value="No Plastic">No Plastic</option>
+                <option value="Saving Electricity">Saving Electricity</option>
+                <option value="Planting Trees">Planting Trees</option>
+                <option value="Water Saving">Water Saving</option>
+                <option value="Waste Segregation">Waste Segregation</option>
+            </select>
+        </div>
+
+        <div id="activityList" class="activity-list"></div>
+
+        <div id="emptyState" class="empty-state">
+            <span>🌱</span>
+            <h3>No activities recorded</h3>
+            <p>Add your first green activity to start tracking your impact.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>LifeOS © 2026 | Manage Your Life. Improve Your World.</p>
+    </footer>
+
+</div>
+
+<script src="js/api-client.js"></script>
+<script src="js/greenlife.js?v=20261216"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

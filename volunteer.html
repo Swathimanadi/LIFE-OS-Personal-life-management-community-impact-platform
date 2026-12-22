@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Connect | LifeOS</title>
+
+    <link rel="stylesheet" href="css/volunteer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <div>
+            <a href="dashboard.html" class="back-link">← Dashboard</a>
+            <h1>Volunteer <span>Connect</span></h1>
+            <p>Connect with opportunities. Create positive change.</p>
+        </div>
+
+        <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>Be the Change You Want to See 🌱</h2>
+            <p>Discover volunteering opportunities and make a difference.</p>
+        </div>
+        <div class="hero-icon">🤝</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>🌍</span>
+            <h2 id="totalEvents">0</h2>
+            <p>Available Events</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🙋</span>
+            <h2 id="joinedEvents">0</h2>
+            <p>Events Joined</p>
+        </div>
+
+        <div class="stat-card">
+            <span>⏱️</span>
+            <h2 id="volunteerHours">0</h2>
+            <p>Volunteer Hours</p>
+        </div>
+    </section>
+
+    <section class="toolbar">
+        <div>
+            <h2>Explore Opportunities</h2>
+            <p>Find an activity that matches your interests.</p>
+            <p class="demo-note">Demo opportunities only; these are not verified real-world events.</p>
+        </div>
+
+        <div class="filters">
+            <input type="search" id="searchEvents"
+                   placeholder="Search opportunities...">
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Environment">Environment</option>
+                <option value="Education">Education</option>
+                <option value="Community">Community</option>
+                <option value="Health">Health</option>
+            </select>
+        </div>
+    </section>
+
+    <section id="eventsGrid" class="events-grid"></section>
+
+    <section class="joined-section">
+        <h2>My Volunteer Activities</h2>
+        <p>Opportunities you have joined.</p>
+
+        <div id="joinedList" class="joined-list"></div>
+
+        <div id="joinedEmpty" class="empty">
+            You haven't joined any activities yet.
+        </div>
+    </section>
+
+    <footer>
+        <p>LifeOS © 2026 | Manage Your Life. Improve Your World.</p>
+    </footer>
+
+</div>
+
+<script src="js/api-client.js"></script>
+<script src="js/volunteer.js?v=20261216"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

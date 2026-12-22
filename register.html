@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeOS | Create Account</title>
+
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+    </div>
+
+    <main class="register-container">
+
+        <a href="index.html" class="logo">Life<span>OS.</span></a>
+
+        <div class="register-card">
+
+            <div class="icon">✦</div>
+
+            <h1>Create Account</h1>
+            <p class="subtitle">Start managing your life with LifeOS.</p>
+
+            <form id="registerForm">
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="password"
+                           placeholder="Create a password"
+                           minlength="8" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm your password" required>
+                </div>
+
+                <label class="terms">
+                    <input type="checkbox" id="terms" required>
+                    I agree to the Terms & Conditions
+                </label>
+
+                <button type="submit" class="register-btn">
+                    Create Account →
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </div>
+
+        </div>
+
+        <p class="footer-text">
+            © 2026 LifeOS. Manage Your Life. Improve Your World.
+        </p>
+
+    </main>
+
+    <script src="js/api-client.js"></script>
+    <script src="js/register.js"></script>
+
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

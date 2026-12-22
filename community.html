@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Reporter | LifeOS</title>
+
+    <link rel="stylesheet" href="css/community.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+    <div class="page-container">
+
+        <header class="topbar">
+            <div>
+                <a href="dashboard.html" class="back-link">← Dashboard</a>
+                <h1>Community <span>Issue Reporter</span></h1>
+                <p>Report problems. Build a better community.</p>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <h2>Make Your Community Better 🌍</h2>
+                <p>Report local issues and keep track of their progress.</p>
+            </div>
+            <div class="welcome-icon">🏙️</div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span>📋</span>
+                <h3 id="totalIssues">0</h3>
+                <p>Total Reports</p>
+            </div>
+
+            <div class="stat-card">
+                <span>🕒</span>
+                <h3 id="reportedIssues">0</h3>
+                <p>Reported</p>
+            </div>
+
+            <div class="stat-card">
+                <span>⚙️</span>
+                <h3 id="progressIssues">0</h3>
+                <p>In Progress</p>
+            </div>
+
+            <div class="stat-card">
+                <span>✅</span>
+                <h3 id="resolvedIssues">0</h3>
+                <p>Resolved</p>
+            </div>
+        </section>
+
+        <main class="main-grid">
+
+            <section class="panel report-panel">
+                <div class="section-heading">
+                    <h2>📝 Report an Issue</h2>
+                    <p>Share a problem in your local community.</p>
+                </div>
+
+                <form id="issueForm">
+
+                    <label for="issueTitle">Issue Title</label>
+                    <input type="text" id="issueTitle"
+                           placeholder="Example: Road damage near park"
+                           maxlength="80" required>
+
+                    <label for="issueCategory">Category</label>
+                    <select id="issueCategory" required>
+                        <option value="">Select category</option>
+                        <option value="Road & Transport">Road & Transport</option>
+                        <option value="Water Supply">Water Supply</option>
+                        <option value="Electricity">Electricity</option>
+                        <option value="Waste Management">Waste Management</option>
+                        <option value="Public Safety">Public Safety</option>
+                        <option value="Environment">Environment</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="issueLocation">General Location</label>
+                    <input type="text" id="issueLocation"
+                           placeholder="Example: Main market area"
+                           maxlength="100" required>
+
+                    <label for="issueDescription">Description</label>
+                    <textarea id="issueDescription"
+                              placeholder="Explain the issue..."
+                              rows="5" maxlength="500" required></textarea>
+
+                    <button type="submit" class="primary-btn">
+                        + Submit Report
+                    </button>
+
+                    <p class="form-note">
+                        Demo project: reports are saved only in this browser.
+                    </p>
+                </form>
+            </section>
+
+            <section class="panel reports-panel">
+                <div class="section-heading">
+                    <h2>📍 Community Reports</h2>
+                    <p>View and manage your submitted reports.</p>
+                </div>
+
+                <div class="filter-row">
+                    <input type="search" id="searchIssues"
+                           placeholder="Search reports...">
+
+                    <select id="statusFilter">
+                        <option value="All">All Status</option>
+                        <option value="Reported">Reported</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Resolved">Resolved</option>
+                    </select>
+                </div>
+
+                <div id="issuesList" class="issues-list"></div>
+
+                <div id="emptyState" class="empty-state">
+                    <span>📭</span>
+                    <h3>No reports yet</h3>
+                    <p>Submit your first community issue to get started.</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>LifeOS © 2026 | Manage Your Life. Improve Your World.</p>
+        </footer>
+
+    </div>
+
+    <script src="js/api-client.js"></script>
+    <script src="js/community.js?v=20261216"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>

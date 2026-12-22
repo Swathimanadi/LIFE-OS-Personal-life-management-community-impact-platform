@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Analytics | LifeOS</title>
+
+    <link rel="stylesheet" href="css/analytics.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/lifeos-visual.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <div>
+            <a href="dashboard.html" class="back-link">← Dashboard</a>
+            <h1>Impact <span>Analytics</span></h1>
+            <p>Understand your progress. Celebrate your achievements.</p>
+        </div>
+
+        <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+    </header>
+
+    <section class="hero">
+        <div>
+            <span class="hero-label">YOUR LIFEOS OVERVIEW</span>
+            <h2>Your Progress. Your Impact. Your Growth. 🚀</h2>
+            <p>See how your personal goals and community actions add up.</p>
+        </div>
+        <div class="hero-icon">📈</div>
+    </section>
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+            <span>✅</span>
+            <h2 id="completedTasks">0</h2>
+            <p>Completed Tasks</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🎯</span>
+            <h2 id="totalGoals">0</h2>
+            <p>Personal Goals</p>
+        </div>
+
+        <div class="stat-card">
+            <span>📚</span>
+            <h2 id="completedSessions">0</h2>
+            <p>Study Sessions</p>
+        </div>
+
+        <div class="stat-card">
+            <span>🤝</span>
+            <h2 id="volunteerCount">0</h2>
+            <p>Volunteer Activities</p>
+        </div>
+
+    </section>
+
+    <main class="analytics-grid">
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>📊 Personal Productivity</h2>
+                <p>Your completed and pending tasks.</p>
+            </div>
+
+            <div class="chart-area">
+                <canvas id="taskChart"></canvas>
+            </div>
+
+            <div class="legend">
+                <span>🟢 Completed</span>
+                <span>🟡 Pending</span>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>📚 Study Overview</h2>
+                <p>Your recorded study sessions.</p>
+            </div>
+
+            <div class="chart-area">
+                <canvas id="studyChart"></canvas>
+            </div>
+
+            <p class="chart-note" id="studySummary">
+                No study sessions recorded yet.
+            </p>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>🌱 Environmental Impact</h2>
+                <p>Your recorded green activities.</p>
+            </div>
+
+            <div class="impact-number">
+                <h2 id="co2Saved">0.00 kg</h2>
+                <p>Estimated CO₂ savings</p>
+            </div>
+
+            <div class="progress-track">
+                <div id="greenProgress"></div>
+            </div>
+
+            <p class="chart-note" id="greenSummary">
+                Start recording green activities to see your progress.
+            </p>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>🤝 Community Contribution</h2>
+                <p>Your volunteer and community activity overview.</p>
+            </div>
+
+            <div class="community-stats">
+                <div>
+                    <span>Volunteer Events Joined</span>
+                    <strong id="joinedVolunteer">0</strong>
+                </div>
+
+                <div>
+                    <span>Community Reports</span>
+                    <strong id="communityReports">0</strong>
+                </div>
+
+                <div>
+                    <span>Resolved Reports</span>
+                    <strong id="resolvedReports">0</strong>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <section class="panel summary-panel">
+        <div class="section-heading">
+            <h2>✨ Your LifeOS Insights</h2>
+            <p>A summary based on your saved activities.</p>
+        </div>
+
+        <div id="insightsList" class="insights-list"></div>
+    </section>
+
+    <footer>
+        <p>LifeOS © 2026 | Manage Your Life. Improve Your World.</p>
+    </footer>
+
+</div>
+
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script src="js/api-client.js"></script>
+<script src="js/analytics.js?v=20261216"></script>
+    <script src="js/lifeos-atmosphere.js"></script>
+
+</body>
+</html>
