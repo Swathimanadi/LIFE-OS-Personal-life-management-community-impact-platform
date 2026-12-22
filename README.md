@@ -1,31 +1,50 @@
-# LifeOS Frontend
+# LifeOS – Life Operating System
 
-LifeOS is a frontend personal life-management and community-impact demo built with HTML, CSS, and vanilla JavaScript.
+## Project Overview
 
-## Run locally
+LifeOS is a web-based personal life-management application designed to manage daily activities, study schedules, community issues, volunteering activities, and environmental contributions in one platform.
 
-Open the project through VS Code Live Server or run:
+It provides a single interface to organize personal tasks and track different activities.
 
-```powershell
+## Modules
+
+1. **Personal Life Manager** – Helps users organize and manage their daily activities.
+2. **Smart Study Planner** – Helps students plan and organize their study activities.
+3. **Community Issue Reporter** – Allows users to report community-related issues.
+4. **Volunteer Connect** – Provides a platform to explore and manage volunteer activities.
+5. **Green Life Tracker** – Helps users track environmental activities.
+6. **Impact Analytics** – Displays activity-related information and estimated impact.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Browser Local Storage
+
+## How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open the project using Live Server.
+
+Alternatively, run the following commands:
+
+```bash
 cd lifeos_work
 py -m http.server 8000
 ```
 
-Then visit `http://127.0.0.1:8000/index.html`.
+Open this URL in your browser:
 
-## Theme
+`http://127.0.0.1:8000/index.html`
 
-LifeOS uses `lifeosTheme` in `localStorage` with either `dark` or `light`.
+## Data Storage
 
-- Dark: emerald nature universe
-- Light: blue planetary universe
+The current frontend demonstration uses browser Local Storage to store user accounts, login information, theme preferences, and module-related data.
 
-## Demo account
+Community reports and volunteer selections are demonstration features. GreenLife values are estimates, not measured environmental results.
 
-Registration and login are browser-based frontend demonstrations. Accounts are stored in `lifeosUsers`, hashed password fields are stored locally, and the active account is stored in `lifeosCurrentUser`.
+## Note
 
-Do not use a real or sensitive password. Production authentication requires secure backend password handling and a database.
-
-## Data
-
-Module data is user-specific and remains in `localStorage` under `lifeos_<module>_<email>`. Community reports and volunteer selections are demonstrations; estimated GreenLife values are not measured environmental results.
+This version represents the frontend demonstration. Secure backend authentication and database integration are required for a production application.
